@@ -1,0 +1,35 @@
+plugins {
+    id 'java'
+}
+
+repositories {
+    mavenCentral()
+}
+
+java {
+    toolchain {
+        languageVersion = JavaLanguageVersion.of(25)
+    }
+}
+
+tasks.register('run', JavaExec) {
+    group = 'application'
+    description = 'Runs the travel offer aggregation benchmark.'
+    classpath = sourceSets.main.runtimeClasspath
+    mainClass = 'ua.kpi.comsys.vthreads.PerformanceBenchmarkMain'
+    javaLauncher = javaToolchains.launcherFor(java.toolchain)
+}
+
+dependencies {
+    testImplementation libs.junit.jupiter
+    testRuntimeOnly libs.junit.platform.launcher
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 25
+}
+
+tasks.named('test') {
+    useJUnitPlatform()
+}

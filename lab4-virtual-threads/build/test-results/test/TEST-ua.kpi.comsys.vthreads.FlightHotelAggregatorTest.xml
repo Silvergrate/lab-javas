@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="ua.kpi.comsys.vthreads.FlightHotelAggregatorTest" tests="16" skipped="0" failures="0" errors="0" timestamp="2026-12-02T15:02:25.714Z" hostname="DESKTOP-4KC971A" time="0.205">
+  <properties/>
+  <testcase name="[1] THREAD_POOL" classname="ua.kpi.comsys.vthreads.FlightHotelAggregatorTest" time="0.052"/>
+  <testcase name="[2] COMPLETABLE_FUTURE" classname="ua.kpi.comsys.vthreads.FlightHotelAggregatorTest" time="0.002"/>
+  <testcase name="[3] VIRTUAL_THREADS" classname="ua.kpi.comsys.vthreads.FlightHotelAggregatorTest" time="0.007"/>
+  <testcase name="asyncApiReturnsAStageThatCompletesAfterAllProvidersRespond()" classname="ua.kpi.comsys.vthreads.FlightHotelAggregatorTest" time="0.027"/>
+  <testcase name="[1] THREAD_POOL" classname="ua.kpi.comsys.vthreads.FlightHotelAggregatorTest" time="0.01"/>
+  <testcase name="[2] COMPLETABLE_FUTURE" classname="ua.kpi.comsys.vthreads.FlightHotelAggregatorTest" time="0.002"/>
+  <testcase name="[3] VIRTUAL_THREADS" classname="ua.kpi.comsys.vthreads.FlightHotelAggregatorTest" time="0.01"/>
+  <testcase name="[1] THREAD_POOL" classname="ua.kpi.comsys.vthreads.FlightHotelAggregatorTest" time="0.008"/>
+  <testcase name="[2] COMPLETABLE_FUTURE" classname="ua.kpi.comsys.vthreads.FlightHotelAggregatorTest" time="0.002"/>
+  <testcase name="[3] VIRTUAL_THREADS" classname="ua.kpi.comsys.vthreads.FlightHotelAggregatorTest" time="0.01"/>
+  <testcase name="[1] THREAD_POOL" classname="ua.kpi.comsys.vthreads.FlightHotelAggregatorTest" time="0.007"/>
+  <testcase name="[2] COMPLETABLE_FUTURE" classname="ua.kpi.comsys.vthreads.FlightHotelAggregatorTest" time="0.004"/>
+  <testcase name="[3] VIRTUAL_THREADS" classname="ua.kpi.comsys.vthreads.FlightHotelAggregatorTest" time="0.005"/>
+  <testcase name="[1] THREAD_POOL" classname="ua.kpi.comsys.vthreads.FlightHotelAggregatorTest" time="0.008"/>
+  <testcase name="[2] COMPLETABLE_FUTURE" classname="ua.kpi.comsys.vthreads.FlightHotelAggregatorTest" time="0.002"/>
+  <testcase name="[3] VIRTUAL_THREADS" classname="ua.kpi.comsys.vthreads.FlightHotelAggregatorTest" time="0.005"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
